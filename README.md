@@ -53,7 +53,7 @@ Andrea.setInfo({
 | [<img src="https://tabularis.dev/og/blog/vice-city-launch-day.png" alt="Still working on GTA VI day?" width="120" />](https://tabularis.dev/blog/vice-city-launch-day) | [Still working on GTA VI day?](https://tabularis.dev/blog/vice-city-launch-day) | 2026-11-19 11:05 |
 | [<img src="https://tabularis.dev/og/blog/neon-plugin-workspaces.png" alt="Using Neon in Tabularis" width="120" />](https://tabularis.dev/blog/neon-plugin-workspaces) | [Using Neon in Tabularis](https://tabularis.dev/blog/neon-plugin-workspaces) | 2026-11-16 19:00 |
 
-*Last updated: 2026-12-06 23:55 UTC*
+*Last updated: 2026-12-07 06:26 UTC*
 <!-- BLOG-POSTS:END -->
 
 ----
