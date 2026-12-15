@@ -53,7 +53,7 @@ Andrea.setInfo({
 | [<img src="https://tabularis.dev/og/blog/v0340-notebook-reports-credential-profiles-schema-notes.png" alt="v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes" width="120" />](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | [v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | 2026-11-26 18:15 |
 | [<img src="https://tabularis.dev/og/blog/vice-city-launch-day.png" alt="Still working on GTA VI day?" width="120" />](https://tabularis.dev/blog/vice-city-launch-day) | [Still working on GTA VI day?](https://tabularis.dev/blog/vice-city-launch-day) | 2026-11-19 11:05 |
 
-*Last updated: 2026-12-14 03:16 UTC*
+*Last updated: 2026-12-15 00:34 UTC*
 <!-- BLOG-POSTS:END -->
 
 ----
