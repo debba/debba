@@ -53,7 +53,7 @@ Andrea.setInfo({
 | [<img src="https://tabularis.dev/og/blog/nitrokey-community-program.png" alt="Tabularis Joins the Nitrokey Community Program" width="120" />](https://tabularis.dev/blog/nitrokey-community-program) | [Tabularis Joins the Nitrokey Community Program](https://tabularis.dev/blog/nitrokey-community-program) | 2026-12-01 10:00 |
 | [<img src="https://tabularis.dev/og/blog/v0340-notebook-reports-credential-profiles-schema-notes.png" alt="v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes" width="120" />](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | [v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | 2026-11-26 18:15 |
 
-*Last updated: 2026-12-17 12:23 UTC*
+*Last updated: 2026-12-17 21:46 UTC*
 <!-- BLOG-POSTS:END -->
 
 ----
