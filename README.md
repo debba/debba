@@ -47,13 +47,13 @@ Andrea.setInfo({
 
 | Preview | Title | Published |
 |---|---|---|
+| [<img src="https://tabularis.dev/og/blog/tabularisdb-wrapped-2026.png" alt="Wrapped 2026: How a database client became a community" width="120" />](https://tabularis.dev/blog/tabularisdb-wrapped-2026) | [Wrapped 2026: How a database client became a community](https://tabularis.dev/blog/tabularisdb-wrapped-2026) | 2026-12-18 07:35 |
 | [<img src="https://tabularis.dev/og/blog/v0370-excel-import-multi-column-sort-notebook-aliases.png" alt="v0.37.0: Excel Import, Multi-Column Sorting, and Notebook Aliases" width="120" />](https://tabularis.dev/blog/v0370-excel-import-multi-column-sort-notebook-aliases) | [v0.37.0: Excel Import, Multi-Column Sorting, and Notebook Aliases](https://tabularis.dev/blog/v0370-excel-import-multi-column-sort-notebook-aliases) | 2026-12-16 11:43 |
 | [<img src="https://tabularis.dev/og/blog/v0360-postgresql-plugin-grid-edits-server-sessions.png" alt="v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions" width="120" />](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | [v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | 2026-12-11 09:00 |
 | [<img src="https://tabularis.dev/og/blog/v0350-excel-export-find-replace-jetbrains-import.png" alt="v0.35.0: Excel Export, Find & Replace, and JetBrains Import" width="120" />](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | [v0.35.0: Excel Export, Find & Replace, and JetBrains Import](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | 2026-12-04 09:00 |
 | [<img src="https://tabularis.dev/og/blog/nitrokey-community-program.png" alt="Tabularis Joins the Nitrokey Community Program" width="120" />](https://tabularis.dev/blog/nitrokey-community-program) | [Tabularis Joins the Nitrokey Community Program](https://tabularis.dev/blog/nitrokey-community-program) | 2026-12-01 10:00 |
-| [<img src="https://tabularis.dev/og/blog/v0340-notebook-reports-credential-profiles-schema-notes.png" alt="v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes" width="120" />](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | [v0.34.0: Notebook Reports, Credential Profiles, and Schema Notes](https://tabularis.dev/blog/v0340-notebook-reports-credential-profiles-schema-notes) | 2026-11-26 18:15 |
 
-*Last updated: 2026-12-18 03:58 UTC*
+*Last updated: 2026-12-18 11:59 UTC*
 <!-- BLOG-POSTS:END -->
 
 ----
