@@ -53,7 +53,7 @@ Andrea.setInfo({
 | [<img src="https://tabularis.dev/og/blog/v0360-postgresql-plugin-grid-edits-server-sessions.png" alt="v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions" width="120" />](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | [v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | 2026-12-11 09:00 |
 | [<img src="https://tabularis.dev/og/blog/v0350-excel-export-find-replace-jetbrains-import.png" alt="v0.35.0: Excel Export, Find & Replace, and JetBrains Import" width="120" />](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | [v0.35.0: Excel Export, Find & Replace, and JetBrains Import](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | 2026-12-04 09:00 |
 
-*Last updated: 2026-12-25 22:29 UTC*
+*Last updated: 2026-12-26 04:38 UTC*
 <!-- BLOG-POSTS:END -->
 
 ----
